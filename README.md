@@ -1,4 +1,48 @@
-# CareerX Documentation
+# AI Career Coach — Full Stack Web App
+
+**Build your resume. Prepare for interviews. Launch your career.**
+
+---
+
+## 📌 Description
+
+This project is an end-to-end **AI-powered Career Coach** — a sleek, responsive web application designed to help users prepare for their careers with ease and confidence.
+
+**Core highlights:**
+- **Interactive Dashboard**: Get personalized AI-driven career insights.
+- **Resume & Cover Letter Builder**: Create professional documents effortlessly.
+- **Mock Interview Generator**: Practice interviews with AI-generated Q&A.
+- **Secure User Authentication**: Manage accounts with secure sign-up and onboarding.
+- **Performance Analytics**: Track growth and progress over time.
+- **Automated Background Jobs**: Keep data fresh and up-to-date.
+
+---
+
+## 🛠️ Built With
+
+- **Frontend**: React (Next.js), Tailwind CSS, Shadcn UI  
+- **Backend**: Node.js, Next.js API routes  
+- **Database**: NeonDB (PostgreSQL) via Prisma ORM  
+- **Authentication**: Clerk (or Auth.js)  
+- **AI Integration**: Gemini AI API for insights, questions, and feedback  
+- **Task Scheduling**: Inngest  
+- **PDF Generation**: PDFKit for resume export  
+- **Deployment**: Vercel  
+
+---
+
+## ✨ Features
+
+- **AI Insights** for career guidance, industry trends, and interview prep.
+- **Resume & Cover Letter Builder** with clean markdown-to-PDF export.
+- **Mock Interviews** with dynamically generated, role-specific questions.
+- **Analytics Dashboard** to measure and visualize progress.
+- **Scalable Architecture** with modern development best practices.
+
+---
+<br>
+
+# Database Choice & Schema Architecture
 
 ## Why PostgreSQL and Prisma ORM?
 
